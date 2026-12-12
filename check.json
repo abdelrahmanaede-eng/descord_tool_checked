@@ -1,15 +1,11 @@
 {
   "app_id": "toolbox",
   "global_enabled": true,
-  "latest_version": "10.0",
+  "latest_version": "11.0",
   "message": "Come and Suck Abdo Alaa Dick Mother Fucker 01114493323",
-  "unknown_versions_enabled": true,
+  "unknown_versions_enabled": false,
   "versions": {
-    "6.0": {
-      "enabled": true,
-      "message": "hi"
-    },
-    "10.0": {
+    "11.0": {
       "enabled": true,
       "message": "hi"
     }
